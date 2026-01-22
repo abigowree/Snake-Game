@@ -1,0 +1,25 @@
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+   
+    background: linear-gradient(135deg, #37ce18, #de1709);
+
+    font-family: Arial, sans-serif;
+}
+
+
+h1 {
+    color: rgb(246, 240, 240);
+    margin-bottom: 15px;
+}
+
+
+#board {
+    border: 4px solid rgb(249, 246, 246);
+}
